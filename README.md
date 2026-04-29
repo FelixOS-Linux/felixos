@@ -1,3 +1,5 @@
+<img src="https://github.com/FelixOS-Linux/felixos-assets/blob/main/banners/felix-os-banner.png?raw=true">
+
 # FelixOS
 
 **Felix** is an Arch-based operating system that delivers a modern, visually appealing user experience without compromising the speed and flexibility that Arch Linux is known for.
